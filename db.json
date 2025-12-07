@@ -1,0 +1,636 @@
+{
+  "users": [
+    {
+      "email": "abdallaeltanany1@gmail.com",
+      "password": "$2a$10$H53IuMnY.LlkG9IVwuBahOWxH5wwkQUrU2nBeFmrKm4lXmIdM0fcS",
+      "name": "abdullah ahmed",
+      "role": "Admin",
+      "id": 1
+    },
+    {
+      "email": "test@admin.com",
+      "password": "$2a$10$Fm13L3Ysm./emGwIbOzSA.DZ7pJjdVOqlRyym4.ZcHaLlrSqcMqAC",
+      "name": "admin",
+      "role": "Admin",
+      "id": 2
+    },
+    {
+      "email": "test@manager.com",
+      "password": "$2a$10$Jc8KHnduWxe/SI5BZiX7E..5ec.r84xci6qIaLY4obWCKk8RN21ua",
+      "name": "manager",
+      "role": "Manager",
+      "id": 3
+    },
+    {
+      "email": "test@div.com",
+      "password": "$2a$10$J06ACbvt9bvLbSyELMms9ueUhlBMwoX4GlP8yy6g8nYJ41NGBnUrO",
+      "name": "developer",
+      "role": "User",
+      "id": 4
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesigne",
+      "status": "In Progress",
+      "startDate": "2024-01-01",
+      "endDate": "2024-03-01",
+      "progress": 45,
+      "budget": 5000
+    },
+    {
+      "id": 2,
+      "name": "Mobile App Development is",
+      "status": "not started",
+      "startDate": "2024-02-10",
+      "endDate": "2024-06-15",
+      "progress": 0,
+      "budget": 12000
+    },
+    {
+      "id": 3,
+      "name": "CRM Upgrade",
+      "status": "Completed",
+      "startDate": "2023-10-01",
+      "endDate": "2024-01-10",
+      "progress": 100,
+      "budget": 8000
+    },
+    {
+      "id": 4,
+      "name": "AI Chatbot Integration",
+      "status": "In Progress",
+      "startDate": "2024-03-01",
+      "endDate": "2024-07-01",
+      "progress": 30,
+      "budget": 15000
+    },
+    {
+      "id": 5,
+      "name": "Marketing Website",
+      "status": "On Hold",
+      "startDate": "2024-01-20",
+      "endDate": "2024-05-01",
+      "progress": 15,
+      "budget": 3000
+    },
+    {
+      "id": 6,
+      "name": "Backend API Revamp",
+      "status": "In Progress",
+      "startDate": "2024-02-01",
+      "endDate": "2024-04-15",
+      "progress": 55,
+      "budget": 9000
+    },
+    {
+      "id": 7,
+      "name": "Security Audit",
+      "status": "Completed",
+      "startDate": "2023-12-01",
+      "endDate": "2024-02-01",
+      "progress": 100,
+      "budget": 2000
+    },
+    {
+      "id": 8,
+      "name": "E-Commerce Platform",
+      "status": "In Progress",
+      "startDate": "2024-01-15",
+      "endDate": "2024-12-01",
+      "progress": 25,
+      "budget": 30000
+    },
+    {
+      "id": 9,
+      "name": "Data Pipeline Migration",
+      "status": "Not Started",
+      "startDate": "2024-05-01",
+      "endDate": "2024-11-01",
+      "progress": 0,
+      "budget": 18000
+    },
+    {
+      "id": 10,
+      "name": "SEO Optimization",
+      "status": "In Progress",
+      "startDate": "2024-02-05",
+      "endDate": "2024-03-20",
+      "progress": 60,
+      "budget": 2500
+    },
+    {
+      "id": 11,
+      "name": "HR Portal",
+      "status": "On Hold",
+      "startDate": "2024-01-10",
+      "endDate": "2024-09-15",
+      "progress": 10,
+      "budget": 7000
+    },
+    {
+      "id": 12,
+      "name": "Inventory System",
+      "status": "Not Started",
+      "startDate": "2024-03-15",
+      "endDate": "2024-10-10",
+      "progress": 0,
+      "budget": 12000
+    },
+    {
+      "id": 13,
+      "name": "User Feedback Tool",
+      "status": "Completed",
+      "startDate": "2023-09-01",
+      "endDate": "2023-12-01",
+      "progress": 100,
+      "budget": 4000
+    },
+    {
+      "id": 14,
+      "name": "Loyalty Program",
+      "status": "In Progress",
+      "startDate": "2024-02-01",
+      "endDate": "2024-06-01",
+      "progress": 45,
+      "budget": 11000
+    },
+    {
+      "id": 15,
+      "name": "Dashboard Analytics",
+      "status": "Not Started",
+      "startDate": "2024-05-10",
+      "endDate": "2024-12-20",
+      "progress": 0,
+      "budget": 20000
+    },
+    {
+      "id": 16,
+      "name": "Cloud Migration",
+      "status": "In Progress",
+      "startDate": "2024-01-20",
+      "endDate": "2024-08-01",
+      "progress": 50,
+      "budget": 25000
+    },
+    {
+      "id": 17,
+      "name": "Email Automation System",
+      "status": "Completed",
+      "startDate": "2023-08-01",
+      "endDate": "2023-10-10",
+      "progress": 100,
+      "budget": 5000
+    },
+    {
+      "id": 18,
+      "name": "Internal Wiki Platform",
+      "status": "On Hold",
+      "startDate": "2024-02-20",
+      "endDate": "2024-06-15",
+      "progress": 20,
+      "budget": 3500
+    },
+    {
+      "id": 19,
+      "name": "Customer Portal",
+      "status": "Not Started",
+      "startDate": "2024-06-01",
+      "endDate": "2024-11-20",
+      "progress": 0,
+      "budget": 15000
+    },
+    {
+      "id": 20,
+      "name": "Payment Gateway Upgrade",
+      "status": "In Progress",
+      "startDate": "2024-01-10",
+      "endDate": "2024-03-30",
+      "progress": 70,
+      "budget": 6000
+    },
+    {
+      "id": 21,
+      "name": "Video Streaming Module",
+      "status": "In Progress",
+      "startDate": "2024-01-05",
+      "endDate": "2024-07-20",
+      "progress": 40,
+      "budget": 22000
+    },
+    {
+      "id": 22,
+      "name": "Bug Tracking System",
+      "status": "Completed",
+      "startDate": "2023-06-15",
+      "endDate": "2023-09-15",
+      "progress": 100,
+      "budget": 4500
+    },
+    {
+      "id": 23,
+      "name": "Customer Support Chat",
+      "status": "In Progress",
+      "startDate": "2024-03-01",
+      "endDate": "2024-06-01",
+      "progress": 35,
+      "budget": 10000
+    },
+    {
+      "id": 24,
+      "name": "API Monitoring Tool",
+      "status": "Not Started",
+      "startDate": "2024-04-10",
+      "endDate": "2024-07-10",
+      "progress": 0,
+      "budget": 8000
+    },
+    {
+      "id": 25,
+      "name": "Workflow Automation",
+      "status": "On Hold",
+      "startDate": "2024-02-01",
+      "endDate": "2024-10-01",
+      "progress": 10,
+      "budget": 12000
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "projectId": 1,
+      "title": "Setup Repo",
+      "status": "Completed",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 2,
+      "projectId": 1,
+      "title": "Create UI Layout",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 3,
+      "projectId": 2,
+      "title": "Design Wireframes",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 2
+    },
+    {
+      "id": 4,
+      "projectId": 2,
+      "title": "Setup Authentication",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 5,
+      "projectId": 3,
+      "title": "Database Migration",
+      "status": "Completed",
+      "priority": "Medium",
+      "assignedTo": 1
+    },
+    {
+      "id": 6,
+      "projectId": 4,
+      "title": "Integrate Chatbot Model",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 7,
+      "projectId": 4,
+      "title": "Frontend Chat UI",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 8,
+      "projectId": 5,
+      "title": "Initial Setup",
+      "status": "On Hold",
+      "priority": "Low",
+      "assignedTo": 2
+    },
+    {
+      "id": 9,
+      "projectId": 6,
+      "title": "Refactor API Endpoints",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 10,
+      "projectId": 6,
+      "title": "Add Unit Tests",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 1
+    },
+    {
+      "id": 11,
+      "projectId": 7,
+      "title": "Security Checklist",
+      "status": "Completed",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 12,
+      "projectId": 8,
+      "title": "Product Listing UI",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 13,
+      "projectId": 8,
+      "title": "Payment Flow",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 14,
+      "projectId": 9,
+      "title": "ETL Script Setup",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 3
+    },
+    {
+      "id": 15,
+      "projectId": 10,
+      "title": "Keyword Research",
+      "status": "In Progress",
+      "priority": "Low",
+      "assignedTo": 2
+    },
+    {
+      "id": 16,
+      "projectId": 10,
+      "title": "SEO Fixes",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 3
+    },
+    {
+      "id": 17,
+      "projectId": 11,
+      "title": "Design Homepage",
+      "status": "On Hold",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 18,
+      "projectId": 12,
+      "title": "Setup DB Schema",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 19,
+      "projectId": 12,
+      "title": "Inventory UI",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 20,
+      "projectId": 13,
+      "title": "Feedback Form",
+      "status": "Completed",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 21,
+      "projectId": 14,
+      "title": "API Integration",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 22,
+      "projectId": 14,
+      "title": "UI Revisions",
+      "status": "Not Started",
+      "priority": "Low",
+      "assignedTo": 2
+    },
+    {
+      "id": 23,
+      "projectId": 15,
+      "title": "Dashboard Setup",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 24,
+      "projectId": 16,
+      "title": "Cloud VM Setup",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 25,
+      "projectId": 16,
+      "title": "Data Transfer Script",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 26,
+      "projectId": 17,
+      "title": "Email Templates",
+      "status": "Completed",
+      "priority": "Low",
+      "assignedTo": 1
+    },
+    {
+      "id": 27,
+      "projectId": 18,
+      "title": "Login Page UI",
+      "status": "On Hold",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 28,
+      "projectId": 19,
+      "title": "Customer Dashboard",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 29,
+      "projectId": 20,
+      "title": "Gateway Testing",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 30,
+      "projectId": 20,
+      "title": "Rollback Logic",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 3
+    },
+    {
+      "id": 31,
+      "projectId": 21,
+      "title": "Video Player UI",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 2
+    },
+    {
+      "id": 32,
+      "projectId": 21,
+      "title": "Streaming Backend",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 33,
+      "projectId": 22,
+      "title": "Bug List Import",
+      "status": "Completed",
+      "priority": "Medium",
+      "assignedTo": 3
+    },
+    {
+      "id": 34,
+      "projectId": 23,
+      "title": "Real-time Chat",
+      "status": "In Progress",
+      "priority": "High",
+      "assignedTo": 3
+    },
+    {
+      "id": 35,
+      "projectId": 23,
+      "title": "Chat UI",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 2
+    },
+    {
+      "id": 36,
+      "projectId": 24,
+      "title": "Monitoring Dashboard",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 37,
+      "projectId": 24,
+      "title": "Alerts Setup",
+      "status": "Not Started",
+      "priority": "Medium",
+      "assignedTo": 3
+    },
+    {
+      "id": 38,
+      "projectId": 25,
+      "title": "Workflow Builder UI",
+      "status": "On Hold",
+      "priority": "High",
+      "assignedTo": 2
+    },
+    {
+      "id": 39,
+      "projectId": 25,
+      "title": "Automation Rules Engine",
+      "status": "On Hold",
+      "priority": "High",
+      "assignedTo": 1
+    },
+    {
+      "id": 40,
+      "projectId": 1,
+      "title": "Content Writing",
+      "status": "In Progress",
+      "priority": "Low",
+      "assignedTo": 2
+    },
+    {
+      "title": "new task",
+      "status": "Not Started",
+      "priority": "High",
+      "assignedTo": 1,
+      "id": 41
+    },
+    {
+      "title": "new task",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 1,
+      "assignedTo": 1,
+      "id": 42
+    },
+    {
+      "title": "new task",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 1,
+      "assignedTo": 1,
+      "id": 43
+    },
+    {
+      "title": "itemTask",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 1,
+      "assignedTo": 1,
+      "id": 44
+    },
+    {
+      "title": "task1",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 1,
+      "assignedTo": 1,
+      "id": 45
+    },
+    {
+      "title": "add new task 1",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 1,
+      "assignedTo": 1,
+      "id": 46
+    },
+    {
+      "title": "newtask",
+      "status": "Not Started",
+      "priority": "Medium",
+      "projectId": 2,
+      "assignedTo": 1,
+      "id": 47
+    }
+  ]
+}
